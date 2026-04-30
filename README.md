@@ -82,6 +82,14 @@ To overcome this limitation, I integrated **pretrained GPT-2 weights from OpenAI
 
 ---
 
+## ▶️ Run in Google Colab
+
+You can also explore and run this project directly in Google Colab:
+
+👉 https://colab.research.google.com/drive/1nzQhT6PZ52i4uDi-BChAB_vr_eBDTIOe
+
+---
+
 ## 📈 Future Improvements
 
 * Train on larger datasets
